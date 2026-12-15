@@ -33,6 +33,8 @@ jobs:
         env:
           RALLYLAB_FEED_URL: ${{ secrets.RALLYLAB_FEED_URL }}
           RALLYLAB_FEED_API_KEY: ${{ secrets.RALLYLAB_FEED_API_KEY }}
+          RALLYLAB_CZECH_FEED_URL: ${{ secrets.RALLYLAB_CZECH_FEED_URL }}
+          RALLYLAB_CZECH_FEED_API_KEY: ${{ secrets.RALLYLAB_CZECH_FEED_API_KEY }}
         run: python scripts/update_feed.py
       - name: Save newly imported match history
         run: |
