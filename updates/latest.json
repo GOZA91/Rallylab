@@ -1,5 +1,5 @@
 {
-  "format": "rallylab-results-v1",
+  "format": "rallylab-results-v2",
   "records": [
     {
       "date": "2026-07-18",
@@ -26,7 +26,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-07-18",
@@ -53,7 +54,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-07-18",
@@ -84,7 +86,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-05-03",
@@ -115,7 +118,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-05-03",
@@ -146,7 +150,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/kacper-marchlewski-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-05-18",
@@ -173,7 +178,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-05-11",
@@ -196,7 +202,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-05-04",
@@ -223,7 +230,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-05-03",
@@ -254,7 +262,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-04-27",
@@ -285,7 +294,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-04-13",
@@ -316,7 +326,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-03-30",
@@ -339,7 +350,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-03-17",
@@ -370,7 +382,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-03-17",
@@ -397,7 +410,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-03-16",
@@ -424,7 +438,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka"
+      "sourceUrl": "https://tabletennistotals.com/match/przemyslaw-blocho-milosz-kukawka",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-27",
@@ -451,7 +466,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/grzegorz-marud-henryk-tkaczyk"
+      "sourceUrl": "https://tabletennistotals.com/match/grzegorz-marud-henryk-tkaczyk",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-26",
@@ -474,7 +490,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/grzegorz-marud-henryk-tkaczyk"
+      "sourceUrl": "https://tabletennistotals.com/match/grzegorz-marud-henryk-tkaczyk",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-26",
@@ -497,7 +514,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/grzegorz-marud-henryk-tkaczyk"
+      "sourceUrl": "https://tabletennistotals.com/match/grzegorz-marud-henryk-tkaczyk",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-21",
@@ -520,7 +538,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-mariusz-zwolinski"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-mariusz-zwolinski",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-21",
@@ -551,7 +570,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-mariusz-zwolinski"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-mariusz-zwolinski",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-14",
@@ -578,7 +598,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-mariusz-zwolinski"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-mariusz-zwolinski",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-14",
@@ -609,7 +630,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-mariusz-zwolinski"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-mariusz-zwolinski",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-04",
@@ -636,7 +658,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-04",
@@ -659,7 +682,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-02",
@@ -682,7 +706,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-02",
@@ -709,7 +734,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-28",
@@ -736,7 +762,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-28",
@@ -763,7 +790,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-26",
@@ -794,7 +822,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-26",
@@ -825,7 +854,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-21",
@@ -852,7 +882,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-10-21",
@@ -879,7 +910,8 @@
         ]
       ],
       "source": "Table Tennis Totals",
-      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek"
+      "sourceUrl": "https://tabletennistotals.com/match/marcin-kowalczyk-artur-szoltysek",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -902,7 +934,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -925,7 +958,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -948,7 +982,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -971,7 +1006,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1002,7 +1038,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1033,7 +1070,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1056,7 +1094,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1083,7 +1122,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1114,7 +1154,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1145,7 +1186,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1168,7 +1210,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1191,7 +1234,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1214,7 +1258,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1241,7 +1286,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1272,7 +1318,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1299,7 +1346,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1322,7 +1370,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1353,7 +1402,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1384,7 +1434,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1411,7 +1462,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1434,7 +1486,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1457,7 +1510,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1480,7 +1534,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1503,7 +1558,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1530,7 +1586,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1553,7 +1610,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1580,7 +1638,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1607,7 +1666,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1630,7 +1690,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1657,7 +1718,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1688,7 +1750,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1711,7 +1774,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1742,7 +1806,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1765,7 +1830,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1796,7 +1862,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1823,7 +1890,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1846,7 +1914,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1877,7 +1946,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1908,7 +1978,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1935,7 +2006,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1966,7 +2038,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -1993,7 +2066,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2016,7 +2090,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2039,7 +2114,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2062,7 +2138,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2085,7 +2162,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2108,7 +2186,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2135,7 +2214,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2162,7 +2242,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2189,7 +2270,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2216,7 +2298,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2247,7 +2330,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2270,7 +2354,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2301,7 +2386,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2324,7 +2410,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2347,7 +2434,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2370,7 +2458,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2393,7 +2482,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2420,7 +2510,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2451,7 +2542,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2478,7 +2570,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2509,7 +2602,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2532,7 +2626,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2559,7 +2654,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2590,7 +2686,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2617,7 +2714,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2644,7 +2742,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2667,7 +2766,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2694,7 +2794,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2717,7 +2818,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2748,7 +2850,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2779,7 +2882,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2806,7 +2910,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2829,7 +2934,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2856,7 +2962,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2883,7 +2990,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2910,7 +3018,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2933,7 +3042,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2960,7 +3070,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -2987,7 +3098,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3010,7 +3122,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3033,7 +3146,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3064,7 +3178,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3091,7 +3206,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3122,7 +3238,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3149,7 +3266,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3176,7 +3294,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3203,7 +3322,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3234,7 +3354,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3261,7 +3382,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3284,7 +3406,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3311,7 +3434,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3342,7 +3466,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3373,7 +3498,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3404,7 +3530,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3431,7 +3558,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3454,7 +3582,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3481,7 +3610,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3508,7 +3638,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3535,7 +3666,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3558,7 +3690,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3589,7 +3722,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3620,7 +3754,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3647,7 +3782,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3674,7 +3810,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3701,7 +3838,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3724,7 +3862,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3751,7 +3890,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3782,7 +3922,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3809,7 +3950,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3832,7 +3974,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3855,7 +3998,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3878,7 +4022,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3901,7 +4046,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3928,7 +4074,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3955,7 +4102,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -3978,7 +4126,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -4005,7 +4154,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -4028,7 +4178,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -4055,7 +4206,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-15",
@@ -4078,7 +4230,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-15?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4105,7 +4258,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4132,7 +4286,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4159,7 +4314,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4186,7 +4342,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4209,7 +4366,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4232,7 +4390,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4259,7 +4418,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4286,7 +4446,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4313,7 +4474,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4344,7 +4506,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4371,7 +4534,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4394,7 +4558,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4421,7 +4586,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4448,7 +4614,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4475,7 +4642,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4502,7 +4670,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4525,7 +4694,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4552,7 +4722,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4583,7 +4754,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4614,7 +4786,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-14",
@@ -4641,7 +4814,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-14?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4668,7 +4842,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4691,7 +4866,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4718,7 +4894,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4749,7 +4926,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4776,7 +4954,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4799,7 +4978,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4822,7 +5002,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4853,7 +5034,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4880,7 +5062,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4907,7 +5090,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4938,7 +5122,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4965,7 +5150,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -4988,7 +5174,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -5011,7 +5198,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -5042,7 +5230,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -5065,7 +5254,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -5092,7 +5282,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -5115,7 +5306,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -5146,7 +5338,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -5169,7 +5362,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -5196,7 +5390,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-11-16",
@@ -5223,7 +5418,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-11-16?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5254,7 +5450,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5281,7 +5478,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5312,7 +5510,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5335,7 +5534,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5358,7 +5558,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5381,7 +5582,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5412,7 +5614,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5439,7 +5642,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5462,7 +5666,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5485,7 +5690,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5508,7 +5714,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5531,7 +5738,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5562,7 +5770,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5585,7 +5794,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5612,7 +5822,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5639,7 +5850,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5670,7 +5882,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5697,7 +5910,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5724,7 +5938,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5755,7 +5970,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5778,7 +5994,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5801,7 +6018,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5824,7 +6042,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5847,7 +6066,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5878,7 +6098,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5905,7 +6126,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5932,7 +6154,8 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
     },
     {
       "date": "2026-12-12",
@@ -5959,7 +6182,2306 @@
         ]
       ],
       "source": "PongData",
-      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results"
+      "sourceUrl": "https://pongdata.com/players/results/elite/2026-12-12?view=results",
+      "league": "TT Elite Series"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "12:30 PM",
+      "timeZone": "ET",
+      "p1": "Radim Urbaniec",
+      "p2": "Vlastimil Kolar",
+      "sets": [
+        [
+          11,
+          6
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "12:30 PM",
+      "timeZone": "ET",
+      "p1": "Tomas Kulhanek",
+      "p2": "Jiri Pozarsky",
+      "sets": [
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "12:30 PM",
+      "timeZone": "ET",
+      "p1": "Viktor Vejvoda",
+      "p2": "Jiri Zuzanek",
+      "sets": [
+        [
+          11,
+          6
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          6
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "12:00 PM",
+      "timeZone": "ET",
+      "p1": "Daniel Tomica",
+      "p2": "Matyas Navedla",
+      "sets": [
+        [
+          4,
+          11
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          4,
+          11
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "12:00 PM",
+      "timeZone": "ET",
+      "p1": "Alfred Rinka",
+      "p2": "Richard Skacelik",
+      "sets": [
+        [
+          4,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "12:00 PM",
+      "timeZone": "ET",
+      "p1": "Petr Zmuda",
+      "p2": "Jan Trefny",
+      "sets": [
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          10
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "12:00 PM",
+      "timeZone": "ET",
+      "p1": "Vaclav Nohejl 2005",
+      "p2": "Jiri Ruzicka",
+      "sets": [
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "12:00 PM",
+      "timeZone": "ET",
+      "p1": "Karel Brozhik",
+      "p2": "Karel Kapras",
+      "sets": [
+        [
+          14,
+          12
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:30 AM",
+      "timeZone": "ET",
+      "p1": "Tibor Chmela",
+      "p2": "Daniel Tomica",
+      "sets": [
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:30 AM",
+      "timeZone": "ET",
+      "p1": "Petr Hejl Jnr",
+      "p2": "Alfred Rinka",
+      "sets": [
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:30 AM",
+      "timeZone": "ET",
+      "p1": "Jiri Pozarsky",
+      "p2": "Petr Zmuda",
+      "sets": [
+        [
+          11,
+          8
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:30 AM",
+      "timeZone": "ET",
+      "p1": "Vlastimil Kolar",
+      "p2": "Vaclav Nohejl 2005",
+      "sets": [
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:30 AM",
+      "timeZone": "ET",
+      "p1": "Jiri Zuzanek",
+      "p2": "Karel Brozhik",
+      "sets": [
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:00 AM",
+      "timeZone": "ET",
+      "p1": "Lukas Velebil",
+      "p2": "Matyas Navedla",
+      "sets": [
+        [
+          12,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          10
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:00 AM",
+      "timeZone": "ET",
+      "p1": "Tomas Kulhanek",
+      "p2": "Jan Trefny",
+      "sets": [
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:00 AM",
+      "timeZone": "ET",
+      "p1": "Viktor Vejvoda",
+      "p2": "Karel Kapras",
+      "sets": [
+        [
+          9,
+          11
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          13,
+          11
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:00 AM",
+      "timeZone": "ET",
+      "p1": "Radim Urbaniec",
+      "p2": "Jiri Ruzicka",
+      "sets": [
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "11:00 AM",
+      "timeZone": "ET",
+      "p1": "Jan Stoch",
+      "p2": "Richard Skacelik",
+      "sets": [
+        [
+          11,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "10:30 AM",
+      "timeZone": "ET",
+      "p1": "Matyas Navedla",
+      "p2": "Tibor Chmela",
+      "sets": [
+        [
+          9,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "10:30 AM",
+      "timeZone": "ET",
+      "p1": "Richard Skacelik",
+      "p2": "Petr Hejl Jnr",
+      "sets": [
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "10:30 AM",
+      "timeZone": "ET",
+      "p1": "Karel Kapras",
+      "p2": "Jiri Zuzanek",
+      "sets": [
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "10:30 AM",
+      "timeZone": "ET",
+      "p1": "Jiri Ruzicka",
+      "p2": "Vlastimil Kolar",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "10:30 AM",
+      "timeZone": "ET",
+      "p1": "Jan Trefny",
+      "p2": "Jiri Pozarsky",
+      "sets": [
+        [
+          14,
+          12
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "10:00 AM",
+      "timeZone": "ET",
+      "p1": "Daniel Tomica",
+      "p2": "Lukas Velebil",
+      "sets": [
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-15",
+      "time": "10:00 AM",
+      "timeZone": "ET",
+      "p1": "Alfred Rinka",
+      "p2": "Jan Stoch",
+      "sets": [
+        [
+          12,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          13,
+          11
+        ]
+      ],
+      "source": "Table Tennis Totals",
+      "sourceUrl": "https://tabletennistotals.com/leagues/czech-liga-pro"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "10:30 PM",
+      "timeZone": "",
+      "p1": "Jiri Plachy",
+      "p2": "Tomas Kulhanek",
+      "sets": [
+        [
+          3,
+          11
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "10:30 PM",
+      "timeZone": "",
+      "p1": "Michal Syroha",
+      "p2": "Ladislav Havel",
+      "sets": [
+        [
+          7,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "10:30 PM",
+      "timeZone": "",
+      "p1": "Vaclav Kosar",
+      "p2": "Tomas Andrle",
+      "sets": [
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "10:00 PM",
+      "timeZone": "",
+      "p1": "Rostislav Hasmanda",
+      "p2": "Martin Stefek",
+      "sets": [
+        [
+          11,
+          7
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "10:00 PM",
+      "timeZone": "",
+      "p1": "Jaroslav Prokupek",
+      "p2": "Dmitro Parhomenko",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "10:00 PM",
+      "timeZone": "",
+      "p1": "Jan Pleskot",
+      "p2": "Ondrej Pastorek",
+      "sets": [
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "9:30 PM",
+      "timeZone": "",
+      "p1": "Julius Didi",
+      "p2": "Martin Stefek",
+      "sets": [
+        [
+          11,
+          7
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "9:30 PM",
+      "timeZone": "",
+      "p1": "Dmitro Parhomenko",
+      "p2": "Tomas Kulhanek",
+      "sets": [
+        [
+          7,
+          11
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "9:30 PM",
+      "timeZone": "",
+      "p1": "Jan Pleskot",
+      "p2": "Martin Novak",
+      "sets": [
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          14,
+          12
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "9:00 PM",
+      "timeZone": "",
+      "p1": "Michal Syroha",
+      "p2": "Ladislav Havel",
+      "sets": [
+        [
+          12,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          10
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "9:00 PM",
+      "timeZone": "",
+      "p1": "Tomas Andrle",
+      "p2": "Rostislav Hasmanda",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "9:00 PM",
+      "timeZone": "",
+      "p1": "Yurii Holovatiuk",
+      "p2": "Jaroslav Prokupek",
+      "sets": [
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "8:30 PM",
+      "timeZone": "",
+      "p1": "Jiri Plachy",
+      "p2": "Dmitro Parhomenko",
+      "sets": [
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "8:30 PM",
+      "timeZone": "",
+      "p1": "Martin Novak",
+      "p2": "Ondrej Pastorek",
+      "sets": [
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "8:30 PM",
+      "timeZone": "",
+      "p1": "Vaclav Kosar",
+      "p2": "Martin Stefek",
+      "sets": [
+        [
+          11,
+          8
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "8:00 PM",
+      "timeZone": "",
+      "p1": "Tomas Andrle",
+      "p2": "Julius Didi",
+      "sets": [
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "8:00 PM",
+      "timeZone": "",
+      "p1": "Jan Pleskot",
+      "p2": "Michal Syroha",
+      "sets": [
+        [
+          11,
+          6
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "8:00 PM",
+      "timeZone": "",
+      "p1": "Yurii Holovatiuk",
+      "p2": "Tomas Kulhanek",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          4,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "7:30 PM",
+      "timeZone": "",
+      "p1": "Jiri Plachy",
+      "p2": "Jaroslav Prokupek",
+      "sets": [
+        [
+          4,
+          11
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "7:30 PM",
+      "timeZone": "",
+      "p1": "Ladislav Havel",
+      "p2": "Ondrej Pastorek",
+      "sets": [
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "7:30 PM",
+      "timeZone": "",
+      "p1": "Vaclav Kosar",
+      "p2": "Rostislav Hasmanda",
+      "sets": [
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "7:00 PM",
+      "timeZone": "",
+      "p1": "Michal Syroha",
+      "p2": "Martin Novak",
+      "sets": [
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          6
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "7:00 PM",
+      "timeZone": "",
+      "p1": "Tomas Andrle",
+      "p2": "Martin Stefek",
+      "sets": [
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "7:00 PM",
+      "timeZone": "",
+      "p1": "Yurii Holovatiuk",
+      "p2": "Dmitro Parhomenko",
+      "sets": [
+        [
+          7,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "6:30 PM",
+      "timeZone": "",
+      "p1": "Jan Pleskot",
+      "p2": "Ondrej Pastorek",
+      "sets": [
+        [
+          9,
+          11
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "6:30 PM",
+      "timeZone": "",
+      "p1": "Vaclav Kosar",
+      "p2": "Julius Didi",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "6:30 PM",
+      "timeZone": "",
+      "p1": "Jiri Plachy",
+      "p2": "Tomas Kulhanek",
+      "sets": [
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "6:00 PM",
+      "timeZone": "",
+      "p1": "Jaroslav Prokupek",
+      "p2": "Dmitro Parhomenko",
+      "sets": [
+        [
+          13,
+          11
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "6:00 PM",
+      "timeZone": "",
+      "p1": "Rostislav Hasmanda",
+      "p2": "Martin Stefek",
+      "sets": [
+        [
+          14,
+          16
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "6:00 PM",
+      "timeZone": "",
+      "p1": "Ladislav Havel",
+      "p2": "Martin Novak",
+      "sets": [
+        [
+          13,
+          11
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "5:30 PM",
+      "timeZone": "",
+      "p1": "Yurii Holovatiuk",
+      "p2": "Jiri Plachy",
+      "sets": [
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "5:30 PM",
+      "timeZone": "",
+      "p1": "Michal Syroha",
+      "p2": "Ondrej Pastorek",
+      "sets": [
+        [
+          11,
+          4
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "5:30 PM",
+      "timeZone": "",
+      "p1": "Vaclav Kosar",
+      "p2": "Tomas Andrle",
+      "sets": [
+        [
+          6,
+          11
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "5:00 PM",
+      "timeZone": "",
+      "p1": "Jaroslav Prokupek",
+      "p2": "Tomas Kulhanek",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "5:00 PM",
+      "timeZone": "",
+      "p1": "Rostislav Hasmanda",
+      "p2": "Julius Didi",
+      "sets": [
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "5:00 PM",
+      "timeZone": "",
+      "p1": "Jan Pleskot",
+      "p2": "Ladislav Havel",
+      "sets": [
+        [
+          11,
+          6
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          4,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "4:30 PM",
+      "timeZone": "",
+      "p1": "Dalimil Machander",
+      "p2": "Vaclav Zidek",
+      "sets": [
+        [
+          11,
+          8
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "4:30 PM",
+      "timeZone": "",
+      "p1": "Yurii Holovatiuk",
+      "p2": "Jiri Plachy",
+      "sets": [
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "4:30 PM",
+      "timeZone": "",
+      "p1": "Strnad J.",
+      "p2": "Miroslav Barta",
+      "sets": [
+        [
+          11,
+          6
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          6
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "4:30 PM",
+      "timeZone": "",
+      "p1": "Dmytro Opanasiuk",
+      "p2": "Rostislav Niezgoda",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-14",
+      "time": "4:05 PM",
+      "timeZone": "",
+      "p1": "Martin Biolek",
+      "p2": "Ondrej Paril",
+      "sets": [
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-14"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "9:00 PM",
+      "timeZone": "",
+      "p1": "Milan Kolar",
+      "p2": "Tomas Fisar",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          4,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "9:00 PM",
+      "timeZone": "",
+      "p1": "Yurii Holovatiuk",
+      "p2": "Jiri Plachy",
+      "sets": [
+        [
+          12,
+          14
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "9:00 PM",
+      "timeZone": "",
+      "p1": "Tomas Janata",
+      "p2": "Ales Bayer",
+      "sets": [
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "8:30 PM",
+      "timeZone": "",
+      "p1": "Martin Vizek",
+      "p2": "Patrik Pycha",
+      "sets": [
+        [
+          6,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          5,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "8:30 PM",
+      "timeZone": "",
+      "p1": "Vladimr Postelt",
+      "p2": "Jiri Dedek",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "8:30 PM",
+      "timeZone": "",
+      "p1": "Frantisek Briza",
+      "p2": "Marek Placek",
+      "sets": [
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "8:00 PM",
+      "timeZone": "",
+      "p1": "Jiri Plachy",
+      "p2": "Radim Pavelka",
+      "sets": [
+        [
+          11,
+          6
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "8:00 PM",
+      "timeZone": "",
+      "p1": "David Horak",
+      "p2": "Tomas Fisar",
+      "sets": [
+        [
+          16,
+          18
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "8:00 PM",
+      "timeZone": "",
+      "p1": "Tomas Janata",
+      "p2": "Karel Brozhik",
+      "sets": [
+        [
+          11,
+          6
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "7:30 PM",
+      "timeZone": "",
+      "p1": "Milan Kolar",
+      "p2": "Marek Placek",
+      "sets": [
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          13,
+          15
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "7:30 PM",
+      "timeZone": "",
+      "p1": "Yurii Holovatiuk",
+      "p2": "Vladimr Postelt",
+      "sets": [
+        [
+          6,
+          11
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "7:30 PM",
+      "timeZone": "",
+      "p1": "Martin Vizek",
+      "p2": "Ales Bayer",
+      "sets": [
+        [
+          11,
+          9
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "timeZone": "",
+      "p1": "Tomas Janata",
+      "p2": "Patrik Pycha",
+      "sets": [
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "timeZone": "",
+      "p1": "Jiri Plachy",
+      "p2": "Jiri Dedek",
+      "sets": [
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
+    },
+    {
+      "league": "Czech Liga Pro",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "timeZone": "",
+      "p1": "Frantisek Briza",
+      "p2": "Tomas Fisar",
+      "sets": [
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "source": "PongData",
+      "sourceUrl": "https://pongdata.com/players/results/czech/2026-12-12?view=results"
     }
-  ]
+  ],
+  "totalRecords": 305,
+  "byLeague": {
+    "TT Elite Series": 224,
+    "Czech Liga Pro": 81
+  },
+  "note": "Limited verified historical starter collection; not a complete league archive."
 }
