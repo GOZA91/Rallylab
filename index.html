@@ -189,7 +189,8 @@ function dailyMatchCard(f){
    <div class="minirow"><div><div class="microlabel">H2H 1–1 split</div><div class="microvalue">${h.n?pct(h.spl,h.n):'—'}</div></div>
    <div><div class="microlabel">H2H 3–0 sweep</div><div class="microvalue">${h.n?pct(h.swp,h.n):'—'}</div></div>
    <div><div class="microlabel">Set 2 recovery, each player</div><div class="miniinfo">${esc(f.a)}: ${pc(a.recovered,a.eligible)}<br>${esc(f.b)}: ${pc(b.recovered,b.eligible)}</div></div></div>
-   <div class="miniinfo" style="margin-top:10px">Tap for directional Set 2 / Set 3 breakdown. Overall player rates include other opponents.</div>
+   <div class="miniinfo" style="margin-top:8px">Set 3 survival after 0–2 · ${esc(f.a)}: ${pc(a.survived,a.down)} · ${esc(f.b)}: ${pc(b.survived,b.down)}</div>
+ <div class="miniinfo" style="margin-top:6px">Tap for directional H2H details. Player rates include other opponents and may have small samples.</div>
  </button>`;
 }
 async function fetchDailySchedule(){
