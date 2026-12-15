@@ -1,7 +1,7 @@
 # Weekly import inbox
 
-Add an authorized completed-match CSV or JSON file here, then use **Actions → RallyLab weekly results refresh → Run workflow** or wait until Monday.
+Place a licensed/permitted completed-match CSV or JSON file in this folder. The [RallyLab site and weekly data](../.github/workflows/weekly-data.yml) GitHub Action checks this folder on Mondays or when manually run.
 
-The script validates set scores and merges new records into `updates/latest.json` without overwriting existing match history. Use the root `weekly_csv_template.csv` format. Do not upload login credentials, API keys or private information.
+Use the repository's `weekly_csv_template.csv` format. The updater verifies the set scores, removes exact duplicates, and preserves existing match records. A compatible feed URL configured as a repository secret can make the weekly imports automatic.
 
-To automate imports without manually adding files, configure repository secret `RALLYLAB_FEED_URL` with an authorized HTTPS CSV/JSON export endpoint. Without either a feed or an inbox file, scheduled checks do not add new data.
+Never commit API keys or private credentials into this public repository.
