@@ -156,6 +156,101 @@ function ledger(m){let recs=allHistory(m);if(!recs.length)return '<div class="em
 function matchWinner(r){return [0,1].reduce((w,i)=>{w[i]=r.sets.filter(s=>sWinner(s)===i).length;return w},[0,0])[0]===3?r.p1:r.p2}
 function renderDetail(){let m=mSelected();if(!m){$('#detailHeading').textContent='No matchup selected';$('#detailSub').textContent='Add or import a matchup to begin.';$('#detailContent').innerHTML='<div class="empty">Use Add matchup to get started.</div>';return;}state.selected=m.id;let o=overall(m);$('#detailHeading').textContent=m.a+' vs. '+m.b;$('#researchTag').textContent=state.demo?' • DEMO':' • VERIFIED HISTORY';$('#detailSub').textContent=`${m.league||'Table tennis'} · ${o.n} recorded head-to-head match${o.n===1?'':'es'}`;$$('[data-tab]').forEach(el=>el.classList.toggle('active',el.dataset.tab===state.tab));$('#detailContent').innerHTML=state.tab==='branches'?branchView(m):state.tab==='live'?liveView(m):state.tab==='ledger'?ledger(m):overview(m);if(state.tab==='live')bindLive(m);}
 function bindLive(m){$$('[data-s1]').forEach(x=>x.onclick=()=>{state.live[m.id]={s1:x.dataset.s1,s2:''};persist();renderDetail();});$$('[data-s2]').forEach(x=>x.onclick=()=>{let l=state.live[m.id]||{};l.s2=x.dataset.s2;state.live[m.id]=l;persist();renderDetail();});['odds2','odds3','stake'].forEach(name=>$('#'+name)?.addEventListener('change',e=>{let v=Number(e.target.value);if(name.startsWith('odds')&&(v===0||v>-100&&v<100)){alert('Enter valid American odds (≤ -100 or ≥ +100).');renderDetail();return;}if(name==='stake'&&(!Number.isFinite(v)||v<=0)){alert('Stake must be greater than zero.');renderDetail();return;}state[name]=v;persist();renderDetail();}));$('#saveLive').onclick=()=>{persist();toast('Tracker saved locally.');};$('#clearLive').onclick=()=>{delete state.live[m.id];persist();renderDetail();};}
+
+/* Daily fixture scanner: league-aware historical analysis from private on-device CSV. */
+let dailyFeed={configured:false,fixtures:[],generatedAt:null},dailyFeedMessage='Schedule feed not connected';
+function centralDate(iso){
+ const d=new Date(iso);if(Number.isNaN(d.getTime()))return '';
+ const bits=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d).filter(p=>p.type!=='literal').map(p=>[p.type,p.value]));
+ return bits.year+'-'+bits.month+'-'+bits.day;
+}
+function centralTime(iso){
+ const d=new Date(iso);return Number.isNaN(d.getTime())?'Time unavailable':new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'2-digit'}).format(d)+' CT';
+}
+function playerRebound(name,league){
+ let eligible=0,recovered=0,down=0,survived=0,swept=0;
+ const rows=playerHistoryIndex.get(playerKey(name,league))||[];
+ for(const r of rows){
+   const me=same(name,r.p1)?0:1;
+   if(sWinner(r.sets[0])!==me){eligible++;if(sWinner(r.sets[1])===me)recovered++;
+     else{down++;if(sWinner(r.sets[2])===me)survived++;else swept++}}
+ }
+ return {eligible,recovered,down,survived,swept};
+}
+function dailyMatchCard(f){
+ const m={a:f.a,b:f.b,league:f.league};
+ const h=overall(m),g=grade(m),a=playerRebound(f.a,f.league),b=playerRebound(f.b,f.league);
+ const pri=g.kind==='good'?'Review first':g.kind==='caution'?'Sweep caution':h.n?'Limited H2H':'No H2H';
+ const pc=(n,d)=>d?n+'/'+d+' ('+pct(n,d)+')':'No data';
+ return `<button class="match" type="button" data-daily-pick="${esc(f.id)}" style="width:100%;text-align:left;margin-bottom:8px">
+   <div class="matchtop"><span class="league">${esc(f.league)} · ${esc(centralTime(f.start))}</span><span class="pill ${esc(g.kind)}">${esc(pri)}</span></div>
+   <div class="matchtitle">${esc(f.a)} <span class="vs">VS</span> ${esc(f.b)}</div>
+   <div class="miniinfo">Status: ${esc(f.status||'scheduled')} · ${h.n} recorded H2H matches</div>
+   <div class="minirow"><div><div class="microlabel">H2H 1–1 split</div><div class="microvalue">${h.n?pct(h.spl,h.n):'—'}</div></div>
+   <div><div class="microlabel">H2H 3–0 sweep</div><div class="microvalue">${h.n?pct(h.swp,h.n):'—'}</div></div>
+   <div><div class="microlabel">Set 2 recovery, each player</div><div class="miniinfo">${esc(f.a)}: ${pc(a.recovered,a.eligible)}<br>${esc(f.b)}: ${pc(b.recovered,b.eligible)}</div></div></div>
+   <div class="miniinfo" style="margin-top:10px">Tap for directional Set 2 / Set 3 breakdown. Overall player rates include other opponents.</div>
+ </button>`;
+}
+async function fetchDailySchedule(){
+ dailyFeedMessage='Checking the schedule feed…';
+ try{
+   const u=new URL('./updates/today.json',location.href);u.searchParams.set('_check',Date.now());
+   const response=await fetch(u,{cache:'no-store',credentials:'omit'});
+   if(!response.ok)throw Error('Schedule file unavailable (HTTP '+response.status+')');
+   const json=await response.json();
+   if(json.format!=='rallylab-fixtures-v1'||!Array.isArray(json.fixtures))throw Error('Unrecognized schedule format');
+   const allowed=['TT Elite Series','Czech Liga Pro'];
+   dailyFeed={configured:!!json.configured,generatedAt:json.generatedAt||null,fixtures:json.fixtures.filter(f=>allowed.includes(f.league)&&f.id&&f.a&&f.b&&f.start&&!isNaN(new Date(f.start).getTime()))};
+   dailyFeedMessage=dailyFeed.configured?'Last feed check: '+new Date(dailyFeed.generatedAt).toLocaleString():'Daily schedule provider not connected. Historical statistics remain available.';
+ }catch(e){dailyFeedMessage='Could not load daily schedule: '+e.message;dailyFeed={configured:false,fixtures:[],generatedAt:null}}
+ if(state.view==='daily')render();
+}
+function renderDailyView(){
+ const current=state.dailyDate||centralDate(new Date().toISOString());
+ const filtered=dailyFeed.fixtures.filter(f=>centralDate(f.start)===current&&(state.leagueFilter==='all'||f.league===state.leagueFilter));
+ const rows=filtered.filter(f=>state.dailyStatus==='all'||(state.dailyStatus||'upcoming')==='upcoming'&&['scheduled','live','result_pending'].includes(f.status)||(state.dailyStatus==='finished'&&f.status==='finished'));
+ const score=f=>{let g=grade({a:f.a,b:f.b,league:f.league});return g.score??-1};
+ rows.sort(state.dailyOrder==='priority'?(a,b)=>score(b)-score(a)||a.start.localeCompare(b.start):(a,b)=>a.start.localeCompare(b.start));
+ const shown=rows.slice(0,state.dailyLimit||80);
+ let html=`<div style="padding:14px 16px"><p class="researchintro">Daily scheduled TT Elite Series & Czech Liga Pro matches. Historic results come from your imported database, including private CSV archives, and are never advertised as predictive probabilities.</p>
+ <div class="toolrow">
+ <label class="field">Day (Central Time)<input class="input" type="date" id="dailyDate" value="${esc(current)}"></label>
+ <select class="input" id="dailyLeague" aria-label="Choose league">
+ <option value="all" ${state.leagueFilter==='all'?'selected':''}>Both leagues</option><option value="TT Elite Series" ${state.leagueFilter==='TT Elite Series'?'selected':''}>TT Elite Series</option><option value="Czech Liga Pro" ${state.leagueFilter==='Czech Liga Pro'?'selected':''}>Czech Liga Pro</option>
+ </select>
+ <select class="input" id="dailyStatus" aria-label="Match statuses">
+ <option value="upcoming" ${(state.dailyStatus||'upcoming')==='upcoming'?'selected':''}>Upcoming + live</option>
+ <option value="all" ${state.dailyStatus==='all'?'selected':''}>All statuses</option>
+ <option value="finished" ${state.dailyStatus==='finished'?'selected':''}>Finished</option>
+ </select>
+ <select class="input" id="dailyOrder" aria-label="Sort daily matchups">
+ <option value="time" ${state.dailyOrder!=='priority'?'selected':''}>Time order</option>
+ <option value="priority" ${state.dailyOrder==='priority'?'selected':''}>Review priority</option>
+ </select>
+ <button class="btn" id="dailyReload">↻ Refresh schedule</button>
+ </div>
+ <div class="notice" style="margin:12px 0"><b>${dailyFeed.configured?'Schedule snapshot':'Schedule not connected'}</b><span>${esc(dailyFeedMessage)}. Schedule is refreshed only when the authorized provider workflow runs; it is not real-time tracking.</span></div>
+ <div class="miniinfo">${rows.length} matches match these filters · Name matching requires the same player spelling as your history. Matches with no recorded H2H still show player-level recovery if available.</div>
+ </div>`;
+ if(!dailyFeed.configured)html+='<div class="empty"><b>No automatic fixture feed connected yet.</b><p>To activate automatic daily match discovery, connect a permitted TT Lossbeater schedule API key in the RallyLab GitHub repository secrets.</p></div>';
+ else if(!rows.length)html+='<div class="empty"><b>No listed matches for this date and status.</b><p>Try All statuses or another day. An empty schedule can also indicate incomplete provider coverage.</p></div>';
+ else html+='<div style="padding:0 14px 18px">'+shown.map(dailyMatchCard).join('')+(rows.length>shown.length?'<div style="text-align:center;padding:10px"><button class="btn" id="dailyMore">Load more matches</button></div>':'')+'</div>';
+ $('#mainList').innerHTML=html;
+ $('#dailyDate').onchange=e=>{state.dailyDate=e.target.value;state.dailySelected=null;state.dailyLimit=80;render()};
+ $('#dailyLeague').onchange=e=>{state.leagueFilter=e.target.value;state.dailySelected=null;state.dailyLimit=80;render()};
+ $('#dailyStatus').onchange=e=>{state.dailyStatus=e.target.value;state.dailyLimit=80;render()};
+ $('#dailyOrder').onchange=e=>{state.dailyOrder=e.target.value;state.dailyLimit=80;render()};
+ $('#dailyReload').onclick=fetchDailySchedule;
+ $('#dailyMore')?.addEventListener('click',()=>{state.dailyLimit=(state.dailyLimit||80)+80;render()});
+ $$('[data-daily-pick]').forEach(b=>b.onclick=()=>{
+   const f=dailyFeed.fixtures.find(x=>x.id===b.dataset.dailyPick);if(!f)return;
+   let m=state.matches.find(x=>pairMatch({p1:f.a,p2:f.b,league:f.league},x));
+   if(!m){m={id:id(),a:f.a,b:f.b,league:f.league,status:'Daily fixture · '+centralTime(f.start)};state.matches.push(m)}
+   state.dailySelected=f.id;state.selected=m.id;state.tab='branches';render();
+   document.querySelector('.selectedpanel').scrollIntoView({block:'nearest',behavior:'smooth'});
+ });
+}
 function renderTracker(){let ent=state.matches.map(m=>({m,l:state.live[m.id]})).filter(x=>x.l&&x.l.s1);return '<div style="padding:17px">'+(!ent.length?'<div class="empty"><b>No tracked matches.</b>Select a matchup, open Live decision, and record the Set 1 winner.</div>':ent.map(({m,l})=>{let loser=same(l.s1,m.a)?m.b:m.a;let status=l.s2?(same(l.s2,loser)?'Set 2 rebound confirmed':'Set 3 decision pending'):'Awaiting Set 2';return `<button class="match" style="width:100%;margin-bottom:9px" data-tracked="${esc(m.id)}"><div class="league">${esc(m.league)}</div><div class="matchtitle">${esc(m.a)} vs. ${esc(m.b)}</div><div class="miniinfo">Set 1: ${esc(l.s1)} · Target: ${esc(loser)}</div><div style="margin-top:8px">${esc(status)}</div></button>`}).join(''))+'</div>'}
 function newestResultDate(){return state.records.reduce((x,r)=>r.date>x?r.date:x,'');}
 function friendlyDate(iso){if(!iso)return 'Not yet';let d=new Date(iso);return Number.isFinite(d.getTime())?d.toLocaleString():'Not yet';}
