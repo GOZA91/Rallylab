@@ -1,0 +1,35 @@
+name: RallyLab daily match schedule
+on:
+  schedule:
+    # Four checks each day, UTC. New schedule is published via the site deployment workflow.
+    - cron: '25 0,6,12,18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rallylab-daily-fixtures
+  cancel-in-progress: false
+jobs:
+  daily-schedule:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retrieve authorized daily fixtures
+        env:
+          RALLYLAB_MATCHES_API_KEY: ${{ secrets.RALLYLAB_MATCHES_API_KEY }}
+        run: python scripts/update_fixtures.py
+      - name: Save updated daily schedule
+        run: |
+          if ! git diff --quiet -- updates/today.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add updates/today.json
+            git commit -m "Refresh RallyLab daily TT match schedule"
+            git pull --rebase
+            git push
+          else
+            echo "Schedule unchanged or data feed not configured."
+          fi
