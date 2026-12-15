@@ -1,37 +1,56 @@
-name: RallyLab weekly results refresh
+name: RallyLab site and weekly data
 on:
+  push:
+    branches: [main]
   schedule:
-    # Mondays, 12:10 UTC (6:10 AM CST / 7:10 AM CDT)
+    # Every Monday 12:10 UTC (6:10 AM CST / 7:10 AM CDT)
     - cron: '10 12 * * 1'
   workflow_dispatch:
+
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
 concurrency:
-  group: rallylab-weekly-data
+  group: rallylab-pages-and-data
   cancel-in-progress: false
+
 jobs:
-  refresh:
+  update-and-publish:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Check out website
+      - name: Check out RallyLab
         uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validate and merge authorized results
+      - name: Merge authorized weekly historical results
         env:
           RALLYLAB_FEED_URL: ${{ secrets.RALLYLAB_FEED_URL }}
           RALLYLAB_FEED_API_KEY: ${{ secrets.RALLYLAB_FEED_API_KEY }}
         run: python scripts/update_feed.py
-      - name: Commit updated history
+      - name: Save newly imported match history
         run: |
           if ! git diff --quiet -- updates/latest.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add updates/latest.json
-            git commit -m "Refresh TT Elite history"
+            git commit -m "Refresh RallyLab TT Elite historical results"
             git push
           else
-            echo "No new match records to publish."
+            echo "Historical data unchanged."
           fi
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload RallyLab site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '.'
+      - name: Deploy current website and data
+        id: deployment
+        uses: actions/deploy-pages@v4
