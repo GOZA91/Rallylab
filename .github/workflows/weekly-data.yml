@@ -1,0 +1,37 @@
+name: RallyLab weekly results refresh
+on:
+  schedule:
+    # Mondays, 12:10 UTC (6:10 AM CST / 7:10 AM CDT)
+    - cron: '10 12 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rallylab-weekly-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate and merge authorized results
+        env:
+          RALLYLAB_FEED_URL: ${{ secrets.RALLYLAB_FEED_URL }}
+          RALLYLAB_FEED_API_KEY: ${{ secrets.RALLYLAB_FEED_API_KEY }}
+        run: python scripts/update_feed.py
+      - name: Commit updated history
+        run: |
+          if ! git diff --quiet -- updates/latest.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add updates/latest.json
+            git commit -m "Refresh TT Elite history"
+            git push
+          else
+            echo "No new match records to publish."
+          fi
