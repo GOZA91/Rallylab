@@ -1,39 +1,41 @@
-# RallyLab — TT Elite Recovery Research
+# RallyLab — TT Elite & Czech Liga Pro Research
 
-A static TT Elite historical-data dashboard built around **Set 2 bounce-back**, **Set 3 recovery when down 0–2**, and **3–0 sweep risk**.
+A public, mobile-friendly table-tennis research dashboard built around **Set 2 recovery after losing Set 1**, **Set 3 survival while trailing 0–2**, and **3–0 sweep history**.
 
-## Publish the website
+**Live site:** https://goza91.github.io/Rallylab/
 
-1. Open [Repository settings → Pages](https://github.com/GOZA91/Rallylab/settings/pages).
-2. Under **Build and deployment → Source**, choose **GitHub Actions**.
-3. Open [Actions](https://github.com/GOZA91/Rallylab/actions) and select **RallyLab site and weekly data**. Use **Run workflow** if a deployment has not yet started.
-4. After deployment succeeds, the public site should be at **https://goza91.github.io/Rallylab/**.
+## Historical data
 
-The site is public and does not need a custom domain.
+The current starter snapshot is **305 complete, sourced matches**:
 
-## Included historical results
+| League | Imported records | Dates included |
+| --- | ---: | --- |
+| TT Elite Series (Poland) | 224 | March–December 2026 |
+| Czech Liga Pro (Czech Republic) | 81 | Dec 12, 14 & 15, 2026 |
 
-The initial snapshot in `updates/latest.json` contains 224 sourced best-of-five match results. This is a limited research sample, *not complete TT Elite coverage*. The dashboard includes a local browser database, set-by-set research, and importing new results. Local manual imports are not synced to other browsers.
+Czech sources: [Table Tennis Totals](https://tabletennistotals.com/leagues/czech-liga-pro) and [PongData Dec 12](https://pongdata.com/players/results/czech/2026-12-12?view=results) / [Dec 14](https://pongdata.com/players/results/czech/2026-12-14). The individual Czech seed records, scores and source links are in `data/czech_initial.json`.
 
-## Weekly refresh
+The downloadable data snapshot is `updates/latest.json`. This is a **limited sample**, not the entire archive or a live schedule. Many head-to-head pairings still have fewer than five recorded matches. League-wide summary percentages from external websites are not treated as player-level probabilities and are not substituted for actual set scores.
 
-The GitHub Actions workflow `.github/workflows/weekly-data.yml` runs every Monday at **12:10 UTC** (6:10 AM CST / 7:10 AM CDT) and also on pushes and manual dispatch. It:
+**League separation:** every stored record now has a `league` value. The matchup board filters by league, and both the browser and the weekly importer keep league-specific matchup histories isolated.
 
-- validates complete set scores,
-- merges and deduplicates results,
-- commits an updated `updates/latest.json` if changes exist, and
-- deploys the current site and results to GitHub Pages.
+## Using the site
 
-**A weekly schedule alone cannot obtain scores.** To ingest fresh records, you must first provide an **authorized** match-result export using either:
+Open RallyLab, use the **Both leagues** dropdown to select TT Elite or Czech Liga Pro, then tap a historical pairing. On the **Set 1 branches** tab, inspect each player's actual bounce-back count, 0–2 survival count, and sweep vulnerability. The **H2H ledger** shows individual scores and source links. The **Live decision** tool is for manual entry; it does not track live sports or place bets.
 
-- repository secret `RALLYLAB_FEED_URL` (an HTTPS endpoint returning RallyLab-compatible CSV/JSON), optionally secret `RALLYLAB_FEED_API_KEY` for providers accepting an `x-api-key` header, or
-- a new weekly CSV/JSON file in `inbox/` (format shown by `weekly_csv_template.csv`).
+## Weekly history updates
 
-Do not put API credentials in a public file. A normal HTML scores website is not compatible with the importer. The updater will not scrape websites automatically.
+The GitHub Actions workflow at `.github/workflows/weekly-data.yml` is scheduled **Mondays at 12:10 UTC** (6:10 AM CST / 7:10 AM CDT). It also deploys on main-branch updates and can be triggered manually.
 
-## Important notes
+To import fresh set-by-set results each week, use one of these methods:
 
-- The research statistics are not proven predictors; small sample sizes can mislead.
-- The website does not place bets.
-- Source licensing, a dependable feed and provider-specific field mapping still need to be confirmed.
-- GitHub scheduled jobs may start later than their nominal time.
+- **Authorized feed:** set repository secret `RALLYLAB_FEED_URL` for a mixed/TT Elite CSV or JSON feed and/or `RALLYLAB_CZECH_FEED_URL` for a separate Czech feed. Optional `RALLYLAB_FEED_API_KEY` and `RALLYLAB_CZECH_FEED_API_KEY` are supported for providers accepting `x-api-key`.
+- **Manual CSV/JSON:** put a permitted weekly export in `inbox/`. Use `weekly_csv_template.csv`; the `league` column must be **TT Elite Series** or **Czech Liga Pro**. Older files without that column are treated as TT Elite for compatibility.
+
+When the workflow runs, it checks complete best-of-five set scores, removes exact duplicates, commits any new data and deploys the current website.
+
+**No feed is connected yet.** A scheduled job alone cannot discover new results. Sources must authorize automated access, and provider-specific API mapping may be needed. Do not post API keys in this public repository or HTML.
+
+## Notes
+
+The research metrics are descriptive and can be highly unstable for small samples. This website is not a betting system and does not place wagers. Manual browser imports and tracking are local to that browser; they do not automatically synchronize across devices. GitHub Actions schedules can start later than requested.
