@@ -23,6 +23,14 @@ The downloadable data snapshot is `updates/latest.json`. This is a **limited sam
 
 Open RallyLab, use the **Both leagues** dropdown to select TT Elite or Czech Liga Pro, then tap a historical pairing. On the **Set 1 branches** tab, inspect each player's actual bounce-back count, 0–2 survival count, and sweep vulnerability. The **H2H ledger** shows individual scores and source links. The **Live decision** tool is for manual entry; it does not track live sports or place bets.
 
+## Importing large private CSV archives (2023 Czech Liga Pro)
+
+Use the public website's **Import results** control to select the user's converted, date-free `Czech_Liga_Pro_2023_RallyLab_Template.csv` file. The site now validates the file, deduplicates records, indexes head-to-head matches, and stores imported results **privately in the importing browser using IndexedDB**, avoiding localStorage's small data quota.
+
+The Bet-Done historical source file is **not committed to this public repository**. Bet-Done's terms describe personal noncommercial download use; redistributing or publishing the full dataset to the public Pages site would require applicable permission. The user is responsible for retaining personal-use permissions and complying with source terms.
+
+A private import appears only on the browser and device where it was selected. To use it on another device, import the CSV there too. Clearing browser site data removes private imports. If the import fails due to storage restrictions or an unsupported browser, nothing is uploaded publicly. **Last 10/20 H2H** does not reliably represent recent matches for undated imported records.
+
 ## Weekly history updates
 
 The GitHub Actions workflow at `.github/workflows/weekly-data.yml` is scheduled **Mondays at 12:10 UTC** (6:10 AM CST / 7:10 AM CDT). It also deploys on main-branch updates and can be triggered manually.
