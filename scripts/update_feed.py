@@ -35,16 +35,17 @@ def valid_sets(sets):
 def normalize(x, idx):
     if not isinstance(x, dict):
         raise ValueError(f"Record {idx}: expected object")
-    date = str(x.get("date", "")).strip()
+    date = str(x.get("date") or "").strip()
     p1 = str(x.get("p1", "")).strip()
     p2 = str(x.get("p2", "")).strip()
     if not p1 or not p2 or p1.casefold() == p2.casefold():
         raise ValueError(f"Record {idx}: invalid players")
-    try:
-        if datetime.strptime(date, "%Y-%m-%d").strftime("%Y-%m-%d") != date:
-            raise ValueError()
-    except ValueError:
-        raise ValueError(f"Record {idx}: invalid date") from None
+    if date:
+        try:
+            if datetime.strptime(date, "%Y-%m-%d").strftime("%Y-%m-%d") != date:
+                raise ValueError()
+        except ValueError:
+            raise ValueError(f"Record {idx}: invalid optional date") from None
     sets = x.get("sets")
     if not valid_sets(sets):
         raise ValueError(f"Record {idx}: invalid/incomplete best-of-five score")
@@ -64,7 +65,7 @@ def normalize(x, idx):
 
 def read_csv(text):
     rdr = csv.DictReader(io.StringIO(text))
-    required = {"date", "player1", "player2"}
+    required = {"player1", "player2"}
     required |= {f"s{i}_{p}" for i in (1, 2, 3) for p in ("p1", "p2")}
     if not rdr.fieldnames or not required.issubset(set(rdr.fieldnames)):
         raise ValueError("CSV must use the included weekly_csv_template.csv columns")
