@@ -32,6 +32,8 @@ To import fresh set-by-set results each week, use one of these methods:
 - **Authorized feed:** set repository secret `RALLYLAB_FEED_URL` for a mixed/TT Elite CSV or JSON feed and/or `RALLYLAB_CZECH_FEED_URL` for a separate Czech feed. Optional `RALLYLAB_FEED_API_KEY` and `RALLYLAB_CZECH_FEED_API_KEY` are supported for providers accepting `x-api-key`.
 - **Manual CSV/JSON:** put a permitted weekly export in `inbox/`. Use `weekly_csv_template.csv`; the `league` column must be **TT Elite Series** or **Czech Liga Pro**. Older files without that column are treated as TT Elite for compatibility.
 
+The CSV template intentionally **has no Date column**. Undated imports are allowed and shown as **Date unknown** in the head-to-head ledger. Dates already in the historical database are preserved. Because matches without dates cannot be chronologically ordered, the **Last 10/Last 20** options may not reflect actual recency for undated records; matching players with identical undated set scores may also be treated as duplicates.
+
 When the workflow runs, it checks complete best-of-five set scores, removes exact duplicates, commits any new data and deploys the current website.
 
 **No feed is connected yet.** A scheduled job alone cannot discover new results. Sources must authorize automated access, and provider-specific API mapping may be needed. Do not post API keys in this public repository or HTML.
