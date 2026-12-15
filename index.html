@@ -77,11 +77,35 @@ function load(){
  }catch(e){console.warn('Could not restore local records',e)}
  return base;
 }
-let state=load();function persist(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){console.warn('Local saving unavailable',e)}}
+let state=load(),privateArchiveRows=[],historyIndex=new Map();
+function persist(){try{const x={...state,records:state.records.filter(r=>!r.__privateArchive),matches:state.matches.filter(m=>!m.__privateArchive)};
+ localStorage.setItem(KEY,JSON.stringify(x));}catch(e){console.warn('Browser settings were not saved',e)}}
+function openPrivateDB(){return new Promise((resolve,reject)=>{if(!window.indexedDB)return reject(Error('Private storage is not available in this browser'));
+ const q=indexedDB.open('rallylab-private-v1',1);
+ q.onupgradeneeded=()=>{if(!q.result.objectStoreNames.contains('history'))q.result.createObjectStore('history')};
+ q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error||Error('Cannot open IndexedDB'))})}
+async function privateDBOperation(method,data){const db=await openPrivateDB();
+ try{return await new Promise((resolve,reject)=>{let tx=db.transaction('history',method==='get'?'readonly':'readwrite'),q=tx.objectStore('history');
+  let request=method==='get'?q.get('personal-imports'):method==='put'?q.put(data,'personal-imports'):q.delete('personal-imports');
+  request.onsuccess=()=>{if(method==='get')resolve(request.result||[])};
+  tx.oncomplete=()=>{if(method!=='get')resolve(true)};
+  request.onerror=()=>reject(request.error||Error('Private archive operation failed'));
+  tx.onerror=()=>reject(tx.error||Error('Private archive transaction failed'))})}finally{db.close()}}
+function pairKey(m){return String(m.league||'TT Elite Series').toLowerCase()+'|'+[String(m.a||m.p1||'').trim().toLowerCase(),String(m.b||m.p2||'').trim().toLowerCase()].sort().join('|')}
+function rebuildHistoryIndex(){historyIndex=new Map();for(const r of state.records){const k=pairKey(r);if(!historyIndex.has(k))historyIndex.set(k,[]);historyIndex.get(k).push(r)}
+ for(const rs of historyIndex.values())rs.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))}
+function mergeImportedRows(rows,priv=false){const seen=new Set(state.records.map(hashRec)),matches=new Set(state.matches.map(pairKey));let added=0,duplicates=0;
+ for(const row of rows){const key=hashRec(row);if(seen.has(key)){duplicates++;continue}seen.add(key);state.records.push(priv?{...row,__privateArchive:true}:row);added++;
+ const pair=pairKey(row);if(!matches.has(pair)){matches.add(pair);state.matches.push({id:id(),a:row.p1,b:row.p2,league:row.league||'TT Elite Series',status:'Historical import',...(priv?{__privateArchive:true}:{})})}}
+ rebuildHistoryIndex();return{added,duplicates}}
+async function restorePrivateRows(){try{const rows=await privateDBOperation('get');if(!Array.isArray(rows)||!rows.length)return;privateArchiveRows=rows;
+ const a=mergeImportedRows(rows,true);state.privateImportedCount=rows.length;render();if(a.added)toast('Loaded '+a.added.toLocaleString()+' privately stored historical matches.')}
+ catch(e){console.warn('Could not restore private match history',e)}}
+
 function nonDemo(){if(state.demo){state.matches=[];state.records=[];state.live={};state.selected=null;state.demo=false;}}
 function same(a,b){return String(a).trim().toLowerCase()===String(b).trim().toLowerCase()}
 function pairMatch(r,m){return same(r.league||'TT Elite Series',m.league||'TT Elite Series')&&((same(r.p1,m.a)&&same(r.p2,m.b))||(same(r.p1,m.b)&&same(r.p2,m.a)))}
-function allHistory(m){if(!m)return[];let r=state.records.filter(x=>pairMatch(x,m)).sort((a,b)=>String(b.date).localeCompare(String(a.date)));return state.window==='all'?r:r.slice(0,Number(state.window));}
+function allHistory(m){if(!m)return[];const r=historyIndex.get(pairKey(m))||[];return state.window==='all'?r:r.slice(0,Number(state.window));}
 function validSets(sets){if(!Array.isArray(sets)||sets.length<3||sets.length>5)return false;let wins=[0,0];for(let [a,b] of sets){if(!Number.isInteger(a)||!Number.isInteger(b)||a<0||b<0||a===b||Math.max(a,b)<11||Math.abs(a-b)<2)return false;wins[a>b?0:1]++;}return Math.max(...wins)===3&&Math.min(...wins)<=2&&wins[0]+wins[1]===sets.length&& !sets.slice(0,-1).reduce((acc,s)=>{acc[s[0]>s[1]?0:1]++;return acc},[0,0]).includes(3)}
 function sWinner(s){return s[0]>s[1]?0:1;}
 function playerIndex(rec,name){return same(rec.p1,name)?0:1}
@@ -158,8 +182,7 @@ function renderUpdates(){let newest=newestResultDate();let next=state.lastCheckA
 function bindUpdates(){const input=$('#feedUrlInput'),btn=$('#pullWeeklyBtn');if(input)input.onchange=()=>{state.updateFeedUrl=input.value.trim()||DEFAULT_FEED;persist()};if(btn)btn.onclick=()=>{state.updateFeedUrl=input.value.trim()||DEFAULT_FEED;persist();pullWeeklyFeed(false)};$('#weeklyImportBtn')?.addEventListener('click',()=>$('#weeklyFile').click());$$('#mainList [data-action]').forEach(el=>el.onclick=()=>action(el.dataset.action));}
 function normalizeIncomingRecord(r,i){if(!r||typeof r!=='object')throw Error('Row '+(i+1)+': not a match object');let p1=String(r.p1||'').trim(),p2=String(r.p2||'').trim(),date=String(r.date||'').trim(),league=String(r.league||'TT Elite Series').trim();if(!p1||!p2||same(p1,p2)||(date&&(!/^(\d{4})-(\d{2})-(\d{2})$/.test(date)||Number.isNaN(new Date(date+'T00:00:00Z').getTime())||new Date(date+'T00:00:00Z').toISOString().slice(0,10)!==date)))throw Error('Row '+(i+1)+': invalid players or optional date');if(!validSets(r.sets))throw Error('Row '+(i+1)+': invalid complete best-of-five score');if(!['TT Elite Series','Czech Liga Pro'].includes(league))throw Error('Row '+(i+1)+': unsupported league');return {league,date,p1,p2,sets:r.sets.map(([a,b])=>[a,b]),time:String(r.time||'').trim(),timeZone:String(r.timeZone||'').trim(),source:String(r.source||'').trim(),sourceUrl:String(r.sourceUrl||'').trim(),...(r.matchId?{matchId:String(r.matchId)}:{})};}
 function parseWeeklyText(s){let v=String(s).trim();if(!v)throw Error('Feed is empty.');if(v.startsWith('{')||v.startsWith('[')){let obj=JSON.parse(v),list=Array.isArray(obj)?obj:obj?.records;if(!Array.isArray(list))throw Error('JSON must contain a records array.');if(list.length>100000)throw Error('Feed is too large.');return list.map(normalizeIncomingRecord)}return parseCSV(v).map(normalizeIncomingRecord);}
-function mergeWeeklyRecords(rows,origin){const keys=new Set(state.records.map(hashRec));let added=0,duplicates=0;for(const r of rows){const key=hashRec(r);if(keys.has(key)){duplicates++;continue}keys.add(key);state.records.push(r);added++;if(!state.matches.some(m=>pairMatch(r,m)))state.matches.push({id:id(),a:r.p1,b:r.p2,league:r.league||'TT Elite Series',status:'Updated history'});}
- state.lastCheckAt=new Date().toISOString();if(added){state.lastUpdateAt=state.lastCheckAt;state.lastUpdateCount=added;}else state.lastUpdateCount=0;state.view='updates';render();const el=$('#weeklyFeedback');if(el)el.textContent=`${origin}: ${added} new result${added===1?'':'s'} added, ${duplicates} duplicate${duplicates===1?'':'s'} skipped. ${state.records.length} total matches. Saved on this device.`;return {added,duplicates};}
+function mergeWeeklyRecords(rows,origin){const {added,duplicates}=mergeImportedRows(rows,false);state.lastCheckAt=new Date().toISOString();if(added){state.lastUpdateAt=state.lastCheckAt;state.lastUpdateCount=added;}else state.lastUpdateCount=0;state.view='updates';render();const el=$('#weeklyFeedback');if(el)el.textContent=`${origin}: ${added} new result${added===1?'':'s'} added, ${duplicates} duplicate${duplicates===1?'':'s'} skipped. ${state.records.length} total matches. Saved on this device.`;return {added,duplicates};}
 async function pullWeeklyFeed(silent=false){let source=String(state.updateFeedUrl||DEFAULT_FEED).trim();if(location.protocol==='file:'){if(!silent)alert('This downloaded HTML file cannot safely pull web data directly. Choose Import weekly CSV / JSON, or host the supplied site with a results feed.');return;}if(!source){if(!silent)alert('Enter a results feed URL first.');return;}let safe=false;try{let u=new URL(source,location.href);safe=u.protocol==='https:'||(u.protocol==='http:'&&['localhost','127.0.0.1'].includes(u.hostname));}catch(e){}if(!safe){if(!silent)alert('Use HTTPS for a remote feed, or localhost for local testing.');return;}let el=$('#weeklyFeedback');if(el)el.textContent='Checking results feed…';try{let u=new URL(source,location.href);u.searchParams.set('_rlcheck',String(Date.now()));let resp=await fetch(u.toString(),{cache:'no-store',credentials:'omit'});if(!resp.ok)throw Error('HTTP '+resp.status+'; feed file unavailable');let text=await resp.text();let rows=parseWeeklyText(text);mergeWeeklyRecords(rows,'Feed checked');}catch(e){if(el)el.textContent='Update unavailable: '+e.message+'. Check the feed URL and CORS permissions. Your existing data was not changed.';if(!silent)console.warn('RallyLab feed could not be loaded:',e);}}
 function importWeeklyFile(file){if(!file)return;if(file.size>30e6){alert('File is too large (30 MB limit).');return;}let reader=new FileReader();reader.onload=()=>{try{const rows=parseWeeklyText(reader.result);const result=mergeWeeklyRecords(rows,file.name);toast(`Weekly update: ${result.added} added, ${result.duplicates} skipped.`)}catch(e){alert('Import failed. No results added.\n'+e.message)}};reader.onerror=()=>alert('Could not read the weekly file.');reader.readAsText(file);}
 
