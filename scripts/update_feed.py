@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge completed TT Elite set scores from a permitted weekly CSV/JSON feed."""
+"""Merge complete TT Elite and Czech Liga Pro matches from permitted CSV/JSON feeds."""
 import csv
 import io
 import json
@@ -48,8 +48,11 @@ def normalize(x, idx):
     sets = x.get("sets")
     if not valid_sets(sets):
         raise ValueError(f"Record {idx}: invalid/incomplete best-of-five score")
+    league = str(x.get("league") or "TT Elite Series").strip()
+    if league not in ("TT Elite Series", "Czech Liga Pro"):
+        raise ValueError(f"Record {idx}: unsupported league {league!r}")
     result = {
-        "date": date, "p1": p1, "p2": p2, "sets": sets,
+        "league": league, "date": date, "p1": p1, "p2": p2, "sets": sets,
         "time": str(x.get("time") or ""),
         "timeZone": str(x.get("timeZone") or ""),
         "source": str(x.get("source") or ""),
@@ -79,6 +82,7 @@ def read_csv(text):
                 raise ValueError(f"CSV row {idx}: invalid set {n}")
             sets.append([int(a), int(b)])
         out.append(normalize({
+            "league": row.get("league") or "TT Elite Series",
             "date": row.get("date"), "p1": row.get("player1"),
             "p2": row.get("player2"), "sets": sets,
             "time": row.get("time_ct") or "",
@@ -106,15 +110,15 @@ def dedup_key(record):
     names = sorted([record["p1"].strip().casefold(), record["p2"].strip().casefold()])
     backwards = record["p1"].strip().casefold() != names[0]
     oriented_sets = [s[::-1] if backwards else s for s in record["sets"]]
-    return (record["date"], record.get("time", ""), record.get("timeZone", ""),
+    return (record["league"], record["date"], record.get("time", ""), record.get("timeZone", ""),
             *names, json.dumps(oriented_sets, separators=(",", ":")))
 
-def fetch_feed(url):
+def fetch_feed(url, secret_name="RALLYLAB_FEED_API_KEY"):
     if urlsplit(url).scheme != "https":
         raise ValueError("Feed URL must use HTTPS")
     headers = {"Accept": "application/json,text/csv", "User-Agent": "RallyLab-Weekly/1.0"}
-    if os.environ.get("RALLYLAB_FEED_API_KEY"):
-        headers["x-api-key"] = os.environ["RALLYLAB_FEED_API_KEY"]
+    if os.environ.get(secret_name) or os.environ.get("RALLYLAB_FEED_API_KEY"):
+        headers["x-api-key"] = os.environ.get(secret_name) or os.environ["RALLYLAB_FEED_API_KEY"]
     with urlopen(Request(url, headers=headers), timeout=45) as resp:
         data = resp.read(MAX_BYTES + 1)
     return parse(data)
@@ -126,7 +130,10 @@ def main():
     sources = []
     feed_url = os.environ.get("RALLYLAB_FEED_URL", "").strip()
     if feed_url:
-        sources.append(("authorized feed", fetch_feed(feed_url)))
+        sources.append(("authorized TT Elite / combined feed", fetch_feed(feed_url)))
+    czech_feed_url = os.environ.get("RALLYLAB_CZECH_FEED_URL", "").strip()
+    if czech_feed_url:
+        sources.append(("authorized Czech feed", fetch_feed(czech_feed_url, "RALLYLAB_CZECH_FEED_API_KEY")))
     for p in sorted(INBOX.glob("*")):
         if p.suffix.lower() in (".csv", ".json"):
             sources.append((p.name, parse(p.read_bytes())))
